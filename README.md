@@ -59,6 +59,7 @@ A repository of **free** awesome teaching resources, mainly for teaching coding 
 ## Classroom Resources
 
 - [Break](https://masterdracula.com/break/) - Clock with customisable large text.
+- [Bingo Print Kit](https://bingoprintkit.com/) - Free printable custom bingo card generator for classrooms and teachers.
 
 ## Wargames
 
