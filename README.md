@@ -59,6 +59,7 @@ A repository of **free** awesome teaching resources, mainly for teaching coding 
 ## Classroom Resources
 
 - [Break](https://masterdracula.com/break/) - Clock with customisable large text.
+- [DrawMini](https://drawmini.com) - Free Paint 11 in the browser for people without Windows, handy in class on Mac, Linux and Chromebook, with no account, no AI and local saving.
 
 ## Wargames
 
