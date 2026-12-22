@@ -59,6 +59,7 @@ A repository of **free** awesome teaching resources, mainly for teaching coding 
 ## Classroom Resources
 
 - [Break](https://masterdracula.com/break/) - Clock with customisable large text.
+- [Certificate Maker](https://play.google.com/store/apps/details?id=com.play3rs.certificatemaker) - Free-to-start Android app for printable PDF certificates (awards, course completion, attendance, kids), batch export from CSV, works offline.
 
 ## Wargames
 
